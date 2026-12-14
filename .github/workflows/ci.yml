@@ -20,7 +20,7 @@ jobs:
       - name: Validate catalogs, build, and test
         run: |
           podman run --rm -i \
-            --mount "type=bind,source=$GITHUB_WORKSPACE,target=/src,readonly" \
+            --mount "type=bind,source=$GITHUB_WORKSPACE,target=/src,readonly,relabel=private" \
             --workdir /src alpine:3.25 sh -eu <<'CI'
           apk add --no-cache cmake gcc gettext-dev musl-dev ninja
           { /lib/ld-musl-x86_64.so.1 2>&1 || :; } | grep -Fx 'Version 1.2.6'
