@@ -19,7 +19,7 @@ jobs:
 
       - name: Validate catalogs, build, and test
         run: |
-          docker run --rm -i \
+          podman run --rm -i \
             --mount "type=bind,source=$GITHUB_WORKSPACE,target=/src,readonly" \
             --workdir /src alpine:3.25 sh -eu <<'CI'
           apk add --no-cache cmake gcc gettext-dev musl-dev ninja
