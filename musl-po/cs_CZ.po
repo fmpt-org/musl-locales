@@ -1,0 +1,943 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Štěpán Šebestian <orangeorange0123@disroot.org>\n"
+"Language-Team: \n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.1\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n>=2 && n<=4 ? 1 : 2);\n"
+
+#: src/errno/__strerror.h:6
+msgid "No error information"
+msgstr "Žádná chybová informace"
+
+#: src/errno/__strerror.h:8
+msgid "Illegal byte sequence"
+msgstr "Ilegální sekvence bajtů"
+
+#: src/errno/__strerror.h:9
+msgid "Domain error"
+msgstr "Doménová chyba"
+
+#: src/errno/__strerror.h:10
+msgid "Result not representable"
+msgstr "Výsledek není reprezentovatelný"
+
+#: src/errno/__strerror.h:12
+msgid "Not a tty"
+msgstr "Není tty"
+
+#: src/errno/__strerror.h:13
+msgid "Permission denied"
+msgstr "Oprávnění zamítnuto"
+
+#: src/errno/__strerror.h:14
+msgid "Operation not permitted"
+msgstr "Operace není povolená"
+
+#: src/errno/__strerror.h:15
+msgid "No such file or directory"
+msgstr "Složka nebo soubor neexistuje"
+
+#: src/errno/__strerror.h:16
+msgid "No such process"
+msgstr "Proces neexistuje"
+
+#: src/errno/__strerror.h:17
+msgid "File exists"
+msgstr "Soubor již existuje"
+
+#: src/errno/__strerror.h:19
+msgid "Value too large for data type"
+msgstr "Hodnota je příliš velká pro datový typ"
+
+#: src/errno/__strerror.h:20
+msgid "No space left on device"
+msgstr "Žádné volné místo na zařízení"
+
+#: src/errno/__strerror.h:21 src/network/gai_strerror.c:14
+#: src/regex/regerror.c:25
+msgid "Out of memory"
+msgstr ""
+
+#: src/errno/__strerror.h:23
+msgid "Resource busy"
+msgstr "Zdroj zaneprázdněn"
+
+#: src/errno/__strerror.h:24
+msgid "Interrupted system call"
+msgstr "Přerušené systémové volání"
+
+#: src/errno/__strerror.h:25
+msgid "Resource temporarily unavailable"
+msgstr "Zdroj dočasně nedostupný"
+
+#: src/errno/__strerror.h:26
+msgid "Invalid seek"
+msgstr "Neplatné hledání"
+
+#: src/errno/__strerror.h:28
+msgid "Cross-device link"
+msgstr "Propojení mezi zařízeními"
+
+#: src/errno/__strerror.h:29
+msgid "Read-only file system"
+msgstr "Souborový systém pouze pro čtení"
+
+#: src/errno/__strerror.h:30
+msgid "Directory not empty"
+msgstr "Složka není prázdná"
+
+#: src/errno/__strerror.h:32
+msgid "Connection reset by peer"
+msgstr "Spojení resetováno druhou stranou"
+
+#: src/errno/__strerror.h:33
+msgid "Operation timed out"
+msgstr "Operaci vypršel čas"
+
+#: src/errno/__strerror.h:34
+msgid "Connection refused"
+msgstr "Spojení odmítnuto"
+
+#: src/errno/__strerror.h:35
+msgid "Host is down"
+msgstr "Host je offline"
+
+#: src/errno/__strerror.h:36
+msgid "Host is unreachable"
+msgstr "Host je nedosažitelný"
+
+#: src/errno/__strerror.h:37
+msgid "Address in use"
+msgstr "Adresa se již používá"
+
+#: src/errno/__strerror.h:39 src/string/strsignal.c:74
+msgid "Broken pipe"
+msgstr "Rozbitá cesta"
+
+#: src/errno/__strerror.h:40
+msgid "I/O error"
+msgstr "Chyba vstupu/výstupu"
+
+#: src/errno/__strerror.h:41
+msgid "No such device or address"
+msgstr "Takové zařízení nebo adresa neexistuje"
+
+#: src/errno/__strerror.h:42
+msgid "Block device required"
+msgstr "Vyžaadováno blokové zařízení"
+
+#: src/errno/__strerror.h:43
+msgid "No such device"
+msgstr "Zařízení neexistuje"
+
+#: src/errno/__strerror.h:44
+msgid "Not a directory"
+msgstr "Není složka"
+
+#: src/errno/__strerror.h:45
+msgid "Is a directory"
+msgstr "Je složka"
+
+#: src/errno/__strerror.h:46
+msgid "Text file busy"
+msgstr "Textový soubor zaneprázdněn"
+
+#: src/errno/__strerror.h:47
+msgid "Exec format error"
+msgstr "Chyba exec formátu"
+
+#: src/errno/__strerror.h:49
+msgid "Invalid argument"
+msgstr "Neplatný argument"
+
+#: src/errno/__strerror.h:51
+msgid "Argument list too long"
+msgstr "Seznam argumentů je příliš dlouhý"
+
+#: src/errno/__strerror.h:52
+msgid "Symbolic link loop"
+msgstr "Smyčka symbolických odkazů"
+
+#: src/errno/__strerror.h:53
+msgid "Filename too long"
+msgstr "Název souboru je příliš dlouhý"
+
+#: src/errno/__strerror.h:54
+msgid "Too many open files in system"
+msgstr "Příliš otevřených souborů v systému"
+
+#: src/errno/__strerror.h:55
+msgid "No file descriptors available"
+msgstr "Žádné popisky souborů nejsou dostupné"
+
+#: src/errno/__strerror.h:56
+msgid "Bad file descriptor"
+msgstr "Špatný popisek souboru"
+
+#: src/errno/__strerror.h:57
+msgid "No child process"
+msgstr "Žádný podřazený proces"
+
+#: src/errno/__strerror.h:58
+msgid "Bad address"
+msgstr "Špatná adresa"
+
+#: src/errno/__strerror.h:59
+msgid "File too large"
+msgstr "Soubor je příliš velký"
+
+#: src/errno/__strerror.h:60
+msgid "Too many links"
+msgstr "Příliš mnoho odkazů"
+
+#: src/errno/__strerror.h:61
+msgid "No locks available"
+msgstr "Žádné zámky nejsou dostupné"
+
+#: src/errno/__strerror.h:63
+msgid "Resource deadlock would occur"
+msgstr "Došlo by k zablokování zdrojů"
+
+#: src/errno/__strerror.h:64
+msgid "State not recoverable"
+msgstr "Stav není obnovitelný"
+
+#: src/errno/__strerror.h:65
+msgid "Previous owner died"
+msgstr "Předchozí majitel zemřel"
+
+#: src/errno/__strerror.h:66
+msgid "Operation canceled"
+msgstr "Operace zrušena"
+
+#: src/errno/__strerror.h:67
+msgid "Function not implemented"
+msgstr "Funkce není implementována"
+
+#: src/errno/__strerror.h:68
+msgid "No message of desired type"
+msgstr "Žádná zpráva žádaného typu"
+
+#: src/errno/__strerror.h:69
+msgid "Identifier removed"
+msgstr "Identifikátor odstraněn"
+
+#: src/errno/__strerror.h:70
+msgid "Device not a stream"
+msgstr "Zařízení není stream"
+
+#: src/errno/__strerror.h:71
+msgid "No data available"
+msgstr "Žádná data nejsou dostupná"
+
+#: src/errno/__strerror.h:72
+msgid "Device timeout"
+msgstr "Zažízení vypršel čas"
+
+#: src/errno/__strerror.h:73
+msgid "Out of streams resources"
+msgstr "Zdroje mimo streamy"
+
+#: src/errno/__strerror.h:74
+msgid "Link has been severed"
+msgstr "Spojení bylo poškozeno"
+
+#: src/errno/__strerror.h:75
+msgid "Protocol error"
+msgstr "Chyba protokolu"
+
+#: src/errno/__strerror.h:76
+msgid "Bad message"
+msgstr "Špatná zpráva"
+
+#: src/errno/__strerror.h:77
+msgid "File descriptor in bad state"
+msgstr "Popisek souboru ve špatném stavu"
+
+#: src/errno/__strerror.h:78
+msgid "Not a socket"
+msgstr "Není socket"
+
+#: src/errno/__strerror.h:79
+msgid "Destination address required"
+msgstr "Adresa cíle vyžadována"
+
+#: src/errno/__strerror.h:80
+msgid "Message too large"
+msgstr "Zpráva je příliš dlouhá"
+
+#: src/errno/__strerror.h:81
+msgid "Protocol wrong type for socket"
+msgstr "Pro socket je protokol špatného typu"
+
+#: src/errno/__strerror.h:82
+msgid "Protocol not available"
+msgstr "Protokol není dostupný"
+
+#: src/errno/__strerror.h:83
+msgid "Protocol not supported"
+msgstr "Protokol není podporován"
+
+#: src/errno/__strerror.h:84
+msgid "Socket type not supported"
+msgstr "Tento typ socketu není podporován"
+
+#: src/errno/__strerror.h:85
+msgid "Not supported"
+msgstr "Není podporováno"
+
+#: src/errno/__strerror.h:86
+msgid "Protocol family not supported"
+msgstr "Rodina protokolů není podporována"
+
+#: src/errno/__strerror.h:87
+msgid "Address family not supported by protocol"
+msgstr "Rodina adres není podporována"
+
+#: src/errno/__strerror.h:88 src/network/hstrerror.c:9
+msgid "Address not available"
+msgstr "Adresa není dostupná"
+
+#: src/errno/__strerror.h:89
+msgid "Network is down"
+msgstr "Síť je offline"
+
+#: src/errno/__strerror.h:90
+msgid "Network unreachable"
+msgstr "Síť je nedosažitelná"
+
+#: src/errno/__strerror.h:91
+msgid "Connection reset by network"
+msgstr "Spojení resetováno sítí"
+
+#: src/errno/__strerror.h:92
+msgid "Connection aborted"
+msgstr "Spojení zrušeno"
+
+#: src/errno/__strerror.h:93
+msgid "No buffer space available"
+msgstr "Žádné místo na bufferu"
+
+#: src/errno/__strerror.h:94
+msgid "Socket is connected"
+msgstr "Socket je připojen"
+
+#: src/errno/__strerror.h:95
+msgid "Socket not connected"
+msgstr "Socket není připojen"
+
+#: src/errno/__strerror.h:96
+msgid "Cannot send after socket shutdown"
+msgstr "Po deaktivaci socketu nelze odeslat"
+
+#: src/errno/__strerror.h:97
+msgid "Operation already in progress"
+msgstr "Operace již probíhá"
+
+#: src/errno/__strerror.h:98
+msgid "Operation in progress"
+msgstr "Operace probíhá"
+
+#: src/errno/__strerror.h:99
+msgid "Stale file handle"
+msgstr "Zastaralý popisovač souboru"
+
+#: src/errno/__strerror.h:100
+msgid "Data consistency error"
+msgstr ""
+
+#: src/errno/__strerror.h:101
+msgid "Resource not available"
+msgstr ""
+
+#: src/errno/__strerror.h:102
+msgid "Remote I/O error"
+msgstr "Chyba vzdáleného vstupu/výstupu"
+
+#: src/errno/__strerror.h:103
+msgid "Quota exceeded"
+msgstr "Kvóta přesaženo"
+
+#: src/errno/__strerror.h:104
+msgid "No medium found"
+msgstr "Žádné médium nenalezeno"
+
+#: src/errno/__strerror.h:105
+msgid "Wrong medium type"
+msgstr "Špatný typ média"
+
+#: src/errno/__strerror.h:106
+msgid "Multihop attempted"
+msgstr ""
+
+#: src/errno/__strerror.h:107
+msgid "Required key not available"
+msgstr ""
+
+#: src/errno/__strerror.h:108
+msgid "Key has expired"
+msgstr ""
+
+#: src/errno/__strerror.h:109
+msgid "Key has been revoked"
+msgstr ""
+
+#: src/errno/__strerror.h:110
+msgid "Key was rejected by service"
+msgstr ""
+
+#: src/locale/langinfo.c:6
+msgid "Sun"
+msgstr "Ne"
+
+#: src/locale/langinfo.c:6
+msgid "Mon"
+msgstr "Po"
+
+#: src/locale/langinfo.c:6
+msgid "Tue"
+msgstr "Út"
+
+#: src/locale/langinfo.c:6
+msgid "Wed"
+msgstr "St"
+
+#: src/locale/langinfo.c:6
+msgid "Thu"
+msgstr "Čt"
+
+#: src/locale/langinfo.c:6
+msgid "Fri"
+msgstr "Pá"
+
+#: src/locale/langinfo.c:6
+msgid "Sat"
+msgstr "So"
+
+#: src/locale/langinfo.c:7
+msgid "Sunday"
+msgstr "Neděle"
+
+#: src/locale/langinfo.c:7
+msgid "Monday"
+msgstr "Pondělí"
+
+#: src/locale/langinfo.c:7
+msgid "Tuesday"
+msgstr "Úterý"
+
+#: src/locale/langinfo.c:7
+msgid "Wednesday"
+msgstr "Středa"
+
+#: src/locale/langinfo.c:8
+msgid "Thursday"
+msgstr "Čtvrtek"
+
+#: src/locale/langinfo.c:8
+msgid "Friday"
+msgstr "Pátek"
+
+#: src/locale/langinfo.c:8
+msgid "Saturday"
+msgstr "Sobota"
+
+#: src/locale/langinfo.c:9
+msgid "Jan"
+msgstr "Led"
+
+#: src/locale/langinfo.c:9
+msgid "Feb"
+msgstr "Úno"
+
+#: src/locale/langinfo.c:9
+msgid "Mar"
+msgstr "Bře"
+
+#: src/locale/langinfo.c:9
+msgid "Apr"
+msgstr "Dub"
+
+#: src/locale/langinfo.c:9 src/locale/langinfo.c:12
+msgid "May"
+msgstr "Kvě"
+
+#: src/locale/langinfo.c:9
+msgid "Jun"
+msgstr "Čvn"
+
+#: src/locale/langinfo.c:10
+msgid "Jul"
+msgstr "Čvc"
+
+#: src/locale/langinfo.c:10
+msgid "Aug"
+msgstr "Srp"
+
+#: src/locale/langinfo.c:10
+msgid "Sep"
+msgstr "Zář"
+
+#: src/locale/langinfo.c:10
+msgid "Oct"
+msgstr "Říj"
+
+#: src/locale/langinfo.c:10
+msgid "Nov"
+msgstr "Lis"
+
+#: src/locale/langinfo.c:10
+msgid "Dec"
+msgstr "Pro"
+
+#: src/locale/langinfo.c:11
+msgid "January"
+msgstr "Leden"
+
+#: src/locale/langinfo.c:11
+msgid "February"
+msgstr "Únor"
+
+#: src/locale/langinfo.c:11
+msgid "March"
+msgstr "Březen"
+
+#: src/locale/langinfo.c:11
+msgid "April"
+msgstr "Duben"
+
+#: src/locale/langinfo.c:12
+msgid "June"
+msgstr "Červen"
+
+#: src/locale/langinfo.c:12
+msgid "July"
+msgstr "Červenec"
+
+#: src/locale/langinfo.c:12
+msgid "August"
+msgstr "Srpen"
+
+#: src/locale/langinfo.c:13
+msgid "September"
+msgstr "Září"
+
+#: src/locale/langinfo.c:13
+msgid "October"
+msgstr "Říjen"
+
+#: src/locale/langinfo.c:13
+msgid "November"
+msgstr "Listopad"
+
+#: src/locale/langinfo.c:13
+msgid "December"
+msgstr "Prosinec"
+
+#: src/locale/langinfo.c:14
+msgid "AM"
+msgstr "AM"
+
+#: src/locale/langinfo.c:14
+msgid "PM"
+msgstr "PM"
+
+#: src/locale/langinfo.c:15 src/locale/langinfo.c:23
+msgid "%a %b %e %T %Y"
+msgstr "%a %b %e %T %Y"
+
+#: src/locale/langinfo.c:16 src/locale/langinfo.c:21
+msgid "%m/%d/%y"
+msgstr "%m/%d/%y"
+
+#: src/locale/langinfo.c:17 src/locale/langinfo.c:24
+msgid "%H:%M:%S"
+msgstr "%H:%M:%S"
+
+#: src/locale/langinfo.c:18
+msgid "%I:%M:%S %p"
+msgstr "%I:%M:%S %p"
+
+#: src/locale/langinfo.c:22
+msgid "0123456789"
+msgstr "0123456789"
+
+#: src/locale/langinfo.c:26
+msgid "^[yY]"
+msgstr "^[yY]"
+
+#: src/locale/langinfo.c:26
+msgid "^[nN]"
+msgstr "^[nN]"
+
+#: src/locale/langinfo.c:26
+msgid "yes"
+msgstr "ano"
+
+#: src/locale/langinfo.c:26
+msgid "no"
+msgstr "ne"
+
+#: src/network/gai_strerror.c:5
+msgid "Invalid flags"
+msgstr "Neplatné vlajky"
+
+#: src/network/gai_strerror.c:6
+msgid "Name does not resolve"
+msgstr "Jméno nelze vyřešit"
+
+#: src/network/gai_strerror.c:7 src/network/hstrerror.c:7
+msgid "Try again"
+msgstr "Zkuste to znovu"
+
+#: src/network/gai_strerror.c:8 src/network/hstrerror.c:8
+msgid "Non-recoverable error"
+msgstr "Neobnovitelná chyba"
+
+#: src/network/gai_strerror.c:9
+msgid "Name has no usable address"
+msgstr ""
+
+#: src/network/gai_strerror.c:10
+msgid "Unrecognized address family or invalid length"
+msgstr "Nerozeznaná rodina adres nebo neplatná délka"
+
+#: src/network/gai_strerror.c:11
+msgid "Unrecognized socket type"
+msgstr "Nerozeznaný typ socketu"
+
+#: src/network/gai_strerror.c:12
+msgid "Unrecognized service"
+msgstr "Nerozeznaná služba"
+
+#: src/network/gai_strerror.c:13 src/network/gai_strerror.c:17
+#: src/network/hstrerror.c:10 src/regex/regerror.c:27
+msgid "Unknown error"
+msgstr "Neznámá chyba"
+
+#: src/network/gai_strerror.c:15
+msgid "System error"
+msgstr "Systémová chyba"
+
+#: src/network/gai_strerror.c:16
+msgid "Overflow"
+msgstr "Přetékání"
+
+#: src/network/hstrerror.c:6
+msgid "Host not found"
+msgstr "Host nenalezen"
+
+#: src/regex/regerror.c:13
+msgid "No error"
+msgstr "Žádná chyba"
+
+#: src/regex/regerror.c:14
+msgid "No match"
+msgstr "Žádná shoda"
+
+#: src/regex/regerror.c:15
+msgid "Invalid regexp"
+msgstr "Špatný regulární výraz"
+
+#: src/regex/regerror.c:16
+msgid "Unknown collating element"
+msgstr "Neznámý srovnávácí prvek"
+
+#: src/regex/regerror.c:17
+msgid "Unknown character class name"
+msgstr "Neznámý název třídy znaků"
+
+#: src/regex/regerror.c:18
+msgid "Trailing backslash"
+msgstr "Zpětné lomítko navíc"
+
+#: src/regex/regerror.c:19
+msgid "Invalid back reference"
+msgstr "Neplatná zpětná reference"
+
+#: src/regex/regerror.c:20
+msgid "Missing ']'"
+msgstr "Chybějící ']'"
+
+#: src/regex/regerror.c:21
+msgid "Missing ')'"
+msgstr "Chybějící ')'"
+
+#: src/regex/regerror.c:22
+msgid "Missing '}'"
+msgstr "Chybějící '}'"
+
+#: src/regex/regerror.c:23
+msgid "Invalid contents of {}"
+msgstr "Neplatný obsah {}"
+
+#: src/regex/regerror.c:24
+msgid "Invalid character range"
+msgstr "Neplatný rozsah znaků"
+
+#: src/regex/regerror.c:26
+msgid "Repetition not preceded by valid expression"
+msgstr "Opakování nepředchází platný výraz"
+
+#: src/string/strsignal.c:61 src/string/strsignal.c:82
+msgid "Unknown signal"
+msgstr "Neznámý signál"
+
+#: src/string/strsignal.c:62
+msgid "Hangup"
+msgstr "Zmrazení"
+
+#: src/string/strsignal.c:63
+msgid "Interrupt"
+msgstr "Přerušení"
+
+#: src/string/strsignal.c:64
+msgid "Quit"
+msgstr "Ukončit"
+
+#: src/string/strsignal.c:65
+msgid "Illegal instruction"
+msgstr "Ilegální instrukce"
+
+#: src/string/strsignal.c:66
+msgid "Trace/breakpoint trap"
+msgstr "Trasa/breakpointu uvězněny"
+
+#: src/string/strsignal.c:67
+msgid "Aborted"
+msgstr "Zrušeno"
+
+#: src/string/strsignal.c:68
+msgid "Bus error"
+msgstr "Chyba busu"
+
+#: src/string/strsignal.c:69
+msgid "Arithmetic exception"
+msgstr "Aritmetická chyba"
+
+#: src/string/strsignal.c:70
+msgid "Killed"
+msgstr "Zabito"
+
+#: src/string/strsignal.c:71
+msgid "User defined signal 1"
+msgstr "Signál definovaný uživatelem 1"
+
+#: src/string/strsignal.c:72
+msgid "Segmentation fault"
+msgstr "Segmentační chyba"
+
+#: src/string/strsignal.c:73
+msgid "User defined signal 2"
+msgstr "Signál definovaný uživatelem 2"
+
+#: src/string/strsignal.c:75
+msgid "Alarm clock"
+msgstr "Budík"
+
+#: src/string/strsignal.c:76
+msgid "Terminated"
+msgstr "Ukončeno"
+
+#: src/string/strsignal.c:78
+msgid "Stack fault"
+msgstr "Chyba stacku"
+
+#: src/string/strsignal.c:84
+msgid "Child process status"
+msgstr "Stav podřazeného procesu"
+
+#: src/string/strsignal.c:85
+msgid "Continued"
+msgstr "Pokračuje se"
+
+#: src/string/strsignal.c:86
+msgid "Stopped (signal)"
+msgstr "Zastaveno (signál)"
+
+#: src/string/strsignal.c:87
+msgid "Stopped"
+msgstr "Zastaveno"
+
+#: src/string/strsignal.c:88
+msgid "Stopped (tty input)"
+msgstr "Zastaveno (vstup na tty)"
+
+#: src/string/strsignal.c:89
+msgid "Stopped (tty output)"
+msgstr "Zastaveno (výstup na tty)"
+
+#: src/string/strsignal.c:90
+msgid "Urgent I/O condition"
+msgstr "Urgentní stav vstupu/výstupu"
+
+#: src/string/strsignal.c:91
+msgid "CPU time limit exceeded"
+msgstr "Překročen limit času CPU"
+
+#: src/string/strsignal.c:92
+msgid "File size limit exceeded"
+msgstr "Překročen limit velikosti souboru"
+
+#: src/string/strsignal.c:93
+msgid "Virtual timer expired"
+msgstr "Virtuální časovač vypršel"
+
+#: src/string/strsignal.c:94
+msgid "Profiling timer expired"
+msgstr "Profilovací časovač vypršel"
+
+#: src/string/strsignal.c:95
+msgid "Window changed"
+msgstr "Okno změněno"
+
+#: src/string/strsignal.c:96
+msgid "I/O possible"
+msgstr "Vstup/výstup možný"
+
+#: src/string/strsignal.c:97
+msgid "Power failure"
+msgstr "Chyba napájení"
+
+#: src/string/strsignal.c:98
+msgid "Bad system call"
+msgstr "Špatné systémové volání"
+
+#: src/string/strsignal.c:99
+msgid "RT32"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT33"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT34"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT35"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT36"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT37"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT38"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT39"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT40"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT41"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT42"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT43"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT44"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT45"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT46"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT47"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT48"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT49"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT50"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT51"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT52"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT53"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT54"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT55"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT56"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT57"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT58"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT59"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT60"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT61"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT62"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT63"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT64"
+msgstr ""

@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  musl:
+    name: Build and test with musl 1.2.6
+    runs-on: self-hosted
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Validate catalogs, build, and test
+        run: |
+          docker run --rm -i \
+            --mount "type=bind,source=$GITHUB_WORKSPACE,target=/src,readonly" \
+            --workdir /src alpine:3.25 sh -eu <<'CI'
+          apk add --no-cache cmake gcc gettext-dev musl-dev ninja
+          { /lib/ld-musl-x86_64.so.1 2>&1 || :; } | grep -Fx 'Version 1.2.6'
+
+          for template in musl-po/musl.pot po/musl-locales.pot; do
+            for catalog in "${template%/*}"/*.po; do
+              msgcmp -N --use-fuzzy --use-untranslated "$catalog" "$template"
+              msgcmp -N --use-fuzzy --use-untranslated "$template" "$catalog"
+              msgfmt --check-format -o /dev/null "$catalog"
+            done
+          done
+
+          cmake -S . -B /tmp/build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DLOCALE_PROFILE=OFF
+          cmake --build /tmp/build
+          cmake --install /tmp/build
+
+          locpath=/usr/share/i18n/locales/musl
+          /usr/bin/locale -a > /tmp/installed-locales
+          for catalog in musl-po/*.po; do
+            name=${catalog##*/}
+            grep -Fxq "${name%.po}.UTF-8" /tmp/installed-locales
+          done
+          env LANG=it_IT.UTF-8 MUSL_LOCPATH="$locpath" /usr/bin/locale -k d_fmt |
+            grep -Fx 'd_fmt="%d/%m/%y"'
+          env LANG=nn_NO.UTF-8 MUSL_LOCPATH="$locpath" /usr/bin/locale --help 2>&1 |
+            grep '^Bruk:'
+          CI

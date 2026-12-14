@@ -1,0 +1,942 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2021-05-31 19:52+0200\n"
+"Last-Translator: Страхиња Радић <contact@strahinja.org>\n"
+"Language-Team: Serbian <sr@li.org>\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.3\n"
+
+#: src/errno/__strerror.h:6
+msgid "No error information"
+msgstr "Нема поруке о грешци"
+
+#: src/errno/__strerror.h:8
+msgid "Illegal byte sequence"
+msgstr "Недозвољен низ бајтова"
+
+#: src/errno/__strerror.h:9
+msgid "Domain error"
+msgstr "Грешка у домену"
+
+#: src/errno/__strerror.h:10
+msgid "Result not representable"
+msgstr "Резултат се не може представити"
+
+#: src/errno/__strerror.h:12
+msgid "Not a tty"
+msgstr "Није tty"
+
+#: src/errno/__strerror.h:13
+msgid "Permission denied"
+msgstr "Овлашћење је одбијено"
+
+#: src/errno/__strerror.h:14
+msgid "Operation not permitted"
+msgstr "Операција није дозвољена"
+
+#: src/errno/__strerror.h:15
+msgid "No such file or directory"
+msgstr "Нема такве датотеке нити директоријума"
+
+#: src/errno/__strerror.h:16
+msgid "No such process"
+msgstr "Нема таквог процеса"
+
+#: src/errno/__strerror.h:17
+msgid "File exists"
+msgstr "Датотека постоји"
+
+#: src/errno/__strerror.h:19
+msgid "Value too large for data type"
+msgstr "Вредност је превелика за тип података"
+
+#: src/errno/__strerror.h:20
+msgid "No space left on device"
+msgstr "Нема више простора на уређају"
+
+#: src/errno/__strerror.h:21 src/network/gai_strerror.c:14
+#: src/regex/regerror.c:25
+msgid "Out of memory"
+msgstr ""
+
+#: src/errno/__strerror.h:23
+msgid "Resource busy"
+msgstr "Ресурс је заузет"
+
+#: src/errno/__strerror.h:24
+msgid "Interrupted system call"
+msgstr "Прекинут системски позив"
+
+#: src/errno/__strerror.h:25
+msgid "Resource temporarily unavailable"
+msgstr "Ресурс је привремено недоступан"
+
+#: src/errno/__strerror.h:26
+msgid "Invalid seek"
+msgstr "Неисправно тражење"
+
+#: src/errno/__strerror.h:28
+msgid "Cross-device link"
+msgstr "Веза између два различита уређаја"
+
+#: src/errno/__strerror.h:29
+msgid "Read-only file system"
+msgstr "Систем датотека само за читање"
+
+#: src/errno/__strerror.h:30
+msgid "Directory not empty"
+msgstr "Директоријум није празан"
+
+#: src/errno/__strerror.h:32
+msgid "Connection reset by peer"
+msgstr "Повезивање поново покренуто од стране суседа"
+
+#: src/errno/__strerror.h:33
+msgid "Operation timed out"
+msgstr "Операција је одложена"
+
+#: src/errno/__strerror.h:34
+msgid "Connection refused"
+msgstr "Повезивање је одбијено"
+
+#: src/errno/__strerror.h:35
+msgid "Host is down"
+msgstr "Хост је оборен"
+
+#: src/errno/__strerror.h:36
+msgid "Host is unreachable"
+msgstr "Хост је недоступан"
+
+#: src/errno/__strerror.h:37
+msgid "Address in use"
+msgstr "Адреса се користи"
+
+#: src/errno/__strerror.h:39 src/string/strsignal.c:74
+msgid "Broken pipe"
+msgstr "Сломљена цев"
+
+#: src/errno/__strerror.h:40
+msgid "I/O error"
+msgstr "У/И грешка"
+
+#: src/errno/__strerror.h:41
+msgid "No such device or address"
+msgstr "Нема таквог уређаја нити адресе"
+
+#: src/errno/__strerror.h:42
+msgid "Block device required"
+msgstr "Захтева се блок уређај"
+
+#: src/errno/__strerror.h:43
+msgid "No such device"
+msgstr "Нема таквог уређаја"
+
+#: src/errno/__strerror.h:44
+msgid "Not a directory"
+msgstr "Није директоријум"
+
+#: src/errno/__strerror.h:45
+msgid "Is a directory"
+msgstr "То је директоријум"
+
+#: src/errno/__strerror.h:46
+msgid "Text file busy"
+msgstr "Текстуална датотека је заузета"
+
+#: src/errno/__strerror.h:47
+msgid "Exec format error"
+msgstr "Грешка у извршном формату"
+
+#: src/errno/__strerror.h:49
+msgid "Invalid argument"
+msgstr "Неисправан аргумент"
+
+#: src/errno/__strerror.h:51
+msgid "Argument list too long"
+msgstr "Листа аргумената је предугачка"
+
+#: src/errno/__strerror.h:52
+msgid "Symbolic link loop"
+msgstr "Петља симболичких веза"
+
+#: src/errno/__strerror.h:53
+msgid "Filename too long"
+msgstr "Назив датотеке је предугачак"
+
+#: src/errno/__strerror.h:54
+msgid "Too many open files in system"
+msgstr "Превише отворених датотека у систему"
+
+#: src/errno/__strerror.h:55
+msgid "No file descriptors available"
+msgstr "Нема доступних дескриптора датотека"
+
+#: src/errno/__strerror.h:56
+msgid "Bad file descriptor"
+msgstr "Лош дескриптор датотеке"
+
+#: src/errno/__strerror.h:57
+msgid "No child process"
+msgstr "Нема подређеног процеса"
+
+#: src/errno/__strerror.h:58
+msgid "Bad address"
+msgstr "Лоша адреса"
+
+#: src/errno/__strerror.h:59
+msgid "File too large"
+msgstr "Датотека је превелика"
+
+#: src/errno/__strerror.h:60
+msgid "Too many links"
+msgstr "Превише веза"
+
+#: src/errno/__strerror.h:61
+msgid "No locks available"
+msgstr "Нема доступних катанаца"
+
+#: src/errno/__strerror.h:63
+msgid "Resource deadlock would occur"
+msgstr "Настало би заглављивање ресурса"
+
+#: src/errno/__strerror.h:64
+msgid "State not recoverable"
+msgstr "Не може се опоравити из овог стања"
+
+#: src/errno/__strerror.h:65
+msgid "Previous owner died"
+msgstr "Претходни власник је мртав"
+
+#: src/errno/__strerror.h:66
+msgid "Operation canceled"
+msgstr "Операција је поништена"
+
+#: src/errno/__strerror.h:67
+msgid "Function not implemented"
+msgstr "Функција није имплементирана"
+
+#: src/errno/__strerror.h:68
+msgid "No message of desired type"
+msgstr "Нема порука жељеног типа"
+
+#: src/errno/__strerror.h:69
+msgid "Identifier removed"
+msgstr "Идентификатор је уклоњен"
+
+#: src/errno/__strerror.h:70
+msgid "Device not a stream"
+msgstr "Уређај није ток"
+
+#: src/errno/__strerror.h:71
+msgid "No data available"
+msgstr "Нема доступних података"
+
+#: src/errno/__strerror.h:72
+msgid "Device timeout"
+msgstr "Тајмаут уређаја"
+
+#: src/errno/__strerror.h:73
+msgid "Out of streams resources"
+msgstr "Нема више ресурса за токове"
+
+#: src/errno/__strerror.h:74
+msgid "Link has been severed"
+msgstr "Веза је прекинута"
+
+#: src/errno/__strerror.h:75
+msgid "Protocol error"
+msgstr "Грешка у протоколу"
+
+#: src/errno/__strerror.h:76
+msgid "Bad message"
+msgstr "Лоша порука"
+
+#: src/errno/__strerror.h:77
+msgid "File descriptor in bad state"
+msgstr "Дескриптор датотеке је у лошем стању"
+
+#: src/errno/__strerror.h:78
+msgid "Not a socket"
+msgstr "Није утичница"
+
+#: src/errno/__strerror.h:79
+msgid "Destination address required"
+msgstr "Захтева се одредишна адреса"
+
+#: src/errno/__strerror.h:80
+msgid "Message too large"
+msgstr "Порука је превелика"
+
+#: src/errno/__strerror.h:81
+msgid "Protocol wrong type for socket"
+msgstr "Протокол је погрешног типа за утичницу"
+
+#: src/errno/__strerror.h:82
+msgid "Protocol not available"
+msgstr "Протокол није доступан"
+
+#: src/errno/__strerror.h:83
+msgid "Protocol not supported"
+msgstr "Протокол није подржан"
+
+#: src/errno/__strerror.h:84
+msgid "Socket type not supported"
+msgstr "Тип утичнице није подржан"
+
+#: src/errno/__strerror.h:85
+msgid "Not supported"
+msgstr "Није подржано"
+
+#: src/errno/__strerror.h:86
+msgid "Protocol family not supported"
+msgstr "Фамилија протокола није подржана"
+
+#: src/errno/__strerror.h:87
+msgid "Address family not supported by protocol"
+msgstr "Фамилија адреса није подржана протоколом"
+
+#: src/errno/__strerror.h:88 src/network/hstrerror.c:9
+msgid "Address not available"
+msgstr "Адреса није доступна"
+
+#: src/errno/__strerror.h:89
+msgid "Network is down"
+msgstr "Мрежа је оборена"
+
+#: src/errno/__strerror.h:90
+msgid "Network unreachable"
+msgstr "Мрежа је недоступна"
+
+#: src/errno/__strerror.h:91
+msgid "Connection reset by network"
+msgstr "Повезивање је поново покренуто од стране мреже"
+
+#: src/errno/__strerror.h:92
+msgid "Connection aborted"
+msgstr "Повезивање је прекинуто"
+
+#: src/errno/__strerror.h:93
+msgid "No buffer space available"
+msgstr "Нема доступног места за бафер"
+
+#: src/errno/__strerror.h:94
+msgid "Socket is connected"
+msgstr "Утичница је повезана"
+
+#: src/errno/__strerror.h:95
+msgid "Socket not connected"
+msgstr "Утичница није повезана"
+
+#: src/errno/__strerror.h:96
+msgid "Cannot send after socket shutdown"
+msgstr "Не може се слати после гашења утичнице"
+
+#: src/errno/__strerror.h:97
+msgid "Operation already in progress"
+msgstr "Операција је већ у току"
+
+#: src/errno/__strerror.h:98
+msgid "Operation in progress"
+msgstr "Операција је у току"
+
+#: src/errno/__strerror.h:99
+msgid "Stale file handle"
+msgstr "Истекла ручка датотеке"
+
+#: src/errno/__strerror.h:100
+msgid "Data consistency error"
+msgstr ""
+
+#: src/errno/__strerror.h:101
+msgid "Resource not available"
+msgstr ""
+
+#: src/errno/__strerror.h:102
+msgid "Remote I/O error"
+msgstr "Грешка у удаљеном У/И"
+
+#: src/errno/__strerror.h:103
+msgid "Quota exceeded"
+msgstr "Квота је премашена"
+
+#: src/errno/__strerror.h:104
+msgid "No medium found"
+msgstr "Ниједан медијум није пронађен"
+
+#: src/errno/__strerror.h:105
+msgid "Wrong medium type"
+msgstr "Погрешан тип медијума"
+
+#: src/errno/__strerror.h:106
+msgid "Multihop attempted"
+msgstr ""
+
+#: src/errno/__strerror.h:107
+msgid "Required key not available"
+msgstr ""
+
+#: src/errno/__strerror.h:108
+msgid "Key has expired"
+msgstr ""
+
+#: src/errno/__strerror.h:109
+msgid "Key has been revoked"
+msgstr ""
+
+#: src/errno/__strerror.h:110
+msgid "Key was rejected by service"
+msgstr ""
+
+#: src/locale/langinfo.c:6
+msgid "Sun"
+msgstr "нед"
+
+#: src/locale/langinfo.c:6
+msgid "Mon"
+msgstr "пон"
+
+#: src/locale/langinfo.c:6
+msgid "Tue"
+msgstr "уто"
+
+#: src/locale/langinfo.c:6
+msgid "Wed"
+msgstr "сре"
+
+#: src/locale/langinfo.c:6
+msgid "Thu"
+msgstr "чет"
+
+#: src/locale/langinfo.c:6
+msgid "Fri"
+msgstr "пет"
+
+#: src/locale/langinfo.c:6
+msgid "Sat"
+msgstr "суб"
+
+#: src/locale/langinfo.c:7
+msgid "Sunday"
+msgstr "недеља"
+
+#: src/locale/langinfo.c:7
+msgid "Monday"
+msgstr "понедељак"
+
+#: src/locale/langinfo.c:7
+msgid "Tuesday"
+msgstr "уторак"
+
+#: src/locale/langinfo.c:7
+msgid "Wednesday"
+msgstr "среда"
+
+#: src/locale/langinfo.c:8
+msgid "Thursday"
+msgstr "четвртак"
+
+#: src/locale/langinfo.c:8
+msgid "Friday"
+msgstr "петак"
+
+#: src/locale/langinfo.c:8
+msgid "Saturday"
+msgstr "субота"
+
+#: src/locale/langinfo.c:9
+msgid "Jan"
+msgstr "јан"
+
+#: src/locale/langinfo.c:9
+msgid "Feb"
+msgstr "феб"
+
+#: src/locale/langinfo.c:9
+msgid "Mar"
+msgstr "мар"
+
+#: src/locale/langinfo.c:9
+msgid "Apr"
+msgstr "апр"
+
+#: src/locale/langinfo.c:9 src/locale/langinfo.c:12
+msgid "May"
+msgstr "мај"
+
+#: src/locale/langinfo.c:9
+msgid "Jun"
+msgstr "јун"
+
+#: src/locale/langinfo.c:10
+msgid "Jul"
+msgstr "јул"
+
+#: src/locale/langinfo.c:10
+msgid "Aug"
+msgstr "авг"
+
+#: src/locale/langinfo.c:10
+msgid "Sep"
+msgstr "сеп"
+
+#: src/locale/langinfo.c:10
+msgid "Oct"
+msgstr "окт"
+
+#: src/locale/langinfo.c:10
+msgid "Nov"
+msgstr "нов"
+
+#: src/locale/langinfo.c:10
+msgid "Dec"
+msgstr "дец"
+
+#: src/locale/langinfo.c:11
+msgid "January"
+msgstr "јануар"
+
+#: src/locale/langinfo.c:11
+msgid "February"
+msgstr "фебруар"
+
+#: src/locale/langinfo.c:11
+msgid "March"
+msgstr "март"
+
+#: src/locale/langinfo.c:11
+msgid "April"
+msgstr "април"
+
+#: src/locale/langinfo.c:12
+msgid "June"
+msgstr "јун"
+
+#: src/locale/langinfo.c:12
+msgid "July"
+msgstr "јул"
+
+#: src/locale/langinfo.c:12
+msgid "August"
+msgstr "август"
+
+#: src/locale/langinfo.c:13
+msgid "September"
+msgstr "септембар"
+
+#: src/locale/langinfo.c:13
+msgid "October"
+msgstr "октобар"
+
+#: src/locale/langinfo.c:13
+msgid "November"
+msgstr "новембар"
+
+#: src/locale/langinfo.c:13
+msgid "December"
+msgstr "децембар"
+
+#: src/locale/langinfo.c:14
+msgid "AM"
+msgstr "AM"
+
+#: src/locale/langinfo.c:14
+msgid "PM"
+msgstr "PM"
+
+#: src/locale/langinfo.c:15 src/locale/langinfo.c:23
+msgid "%a %b %e %T %Y"
+msgstr "%a %b %e %T %Y"
+
+#: src/locale/langinfo.c:16 src/locale/langinfo.c:21
+msgid "%m/%d/%y"
+msgstr "%d.%m.%y."
+
+#: src/locale/langinfo.c:17 src/locale/langinfo.c:24
+msgid "%H:%M:%S"
+msgstr "%H:%M:%S"
+
+#: src/locale/langinfo.c:18
+msgid "%I:%M:%S %p"
+msgstr "%I:%M:%S %p"
+
+#: src/locale/langinfo.c:22
+msgid "0123456789"
+msgstr "0123456789"
+
+#: src/locale/langinfo.c:26
+msgid "^[yY]"
+msgstr "^[дД]"
+
+#: src/locale/langinfo.c:26
+msgid "^[nN]"
+msgstr "^[нН]"
+
+#: src/locale/langinfo.c:26
+msgid "yes"
+msgstr "да"
+
+#: src/locale/langinfo.c:26
+msgid "no"
+msgstr "не"
+
+#: src/network/gai_strerror.c:5
+msgid "Invalid flags"
+msgstr "Неисправне заставице"
+
+#: src/network/gai_strerror.c:6
+msgid "Name does not resolve"
+msgstr "Име се не може разрешити"
+
+#: src/network/gai_strerror.c:7 src/network/hstrerror.c:7
+msgid "Try again"
+msgstr "Покушајте поново"
+
+#: src/network/gai_strerror.c:8 src/network/hstrerror.c:8
+msgid "Non-recoverable error"
+msgstr "Грешка од које се не може опоравити"
+
+#: src/network/gai_strerror.c:9
+msgid "Name has no usable address"
+msgstr ""
+
+#: src/network/gai_strerror.c:10
+msgid "Unrecognized address family or invalid length"
+msgstr "Непозната фамилија адреса или неисправна дужина"
+
+#: src/network/gai_strerror.c:11
+msgid "Unrecognized socket type"
+msgstr "Непознат тип утичнице"
+
+#: src/network/gai_strerror.c:12
+msgid "Unrecognized service"
+msgstr "Непознат сервис"
+
+#: src/network/gai_strerror.c:13 src/network/gai_strerror.c:17
+#: src/network/hstrerror.c:10 src/regex/regerror.c:27
+msgid "Unknown error"
+msgstr "Непозната грешка"
+
+#: src/network/gai_strerror.c:15
+msgid "System error"
+msgstr "Системска грешка"
+
+#: src/network/gai_strerror.c:16
+msgid "Overflow"
+msgstr "Преливање"
+
+#: src/network/hstrerror.c:6
+msgid "Host not found"
+msgstr "Хост није пронађен"
+
+#: src/regex/regerror.c:13
+msgid "No error"
+msgstr "Нема грешке"
+
+#: src/regex/regerror.c:14
+msgid "No match"
+msgstr "Нема подударања"
+
+#: src/regex/regerror.c:15
+msgid "Invalid regexp"
+msgstr "Неисправни регизраз"
+
+#: src/regex/regerror.c:16
+msgid "Unknown collating element"
+msgstr "Непознат елемент ређања"
+
+#: src/regex/regerror.c:17
+msgid "Unknown character class name"
+msgstr "Непознат назив класе знакова"
+
+#: src/regex/regerror.c:18
+msgid "Trailing backslash"
+msgstr "Обрнута коса црта на крају"
+
+#: src/regex/regerror.c:19
+msgid "Invalid back reference"
+msgstr "Неисправна повратна референца"
+
+#: src/regex/regerror.c:20
+msgid "Missing ']'"
+msgstr "Недостаје „]“"
+
+#: src/regex/regerror.c:21
+msgid "Missing ')'"
+msgstr "Недостаје „)“"
+
+#: src/regex/regerror.c:22
+msgid "Missing '}'"
+msgstr "Недостаје „}“"
+
+#: src/regex/regerror.c:23
+msgid "Invalid contents of {}"
+msgstr "Неисправан садржај {}"
+
+#: src/regex/regerror.c:24
+msgid "Invalid character range"
+msgstr "Неисправан опсег знакова"
+
+#: src/regex/regerror.c:26
+msgid "Repetition not preceded by valid expression"
+msgstr "Понављању не претходи исправан израз"
+
+#: src/string/strsignal.c:61 src/string/strsignal.c:82
+msgid "Unknown signal"
+msgstr "Непознат сигнал"
+
+#: src/string/strsignal.c:62
+msgid "Hangup"
+msgstr "Прекинута веза"
+
+#: src/string/strsignal.c:63
+msgid "Interrupt"
+msgstr "Прекид"
+
+#: src/string/strsignal.c:64
+msgid "Quit"
+msgstr "Излаз"
+
+#: src/string/strsignal.c:65
+msgid "Illegal instruction"
+msgstr "Недозвољена инструкција"
+
+#: src/string/strsignal.c:66
+msgid "Trace/breakpoint trap"
+msgstr "Клопка праћења/тачке прекида"
+
+#: src/string/strsignal.c:67
+msgid "Aborted"
+msgstr "Прекинуто"
+
+#: src/string/strsignal.c:68
+msgid "Bus error"
+msgstr "Грешка bus-а"
+
+#: src/string/strsignal.c:69
+msgid "Arithmetic exception"
+msgstr "Аритметички изузетак"
+
+#: src/string/strsignal.c:70
+msgid "Killed"
+msgstr "Убијен"
+
+#: src/string/strsignal.c:71
+msgid "User defined signal 1"
+msgstr "Кориснички дефинисан сигнал 1"
+
+#: src/string/strsignal.c:72
+msgid "Segmentation fault"
+msgstr "Грешка сегментације"
+
+#: src/string/strsignal.c:73
+msgid "User defined signal 2"
+msgstr "Кориснички дефинисан сигнал 2"
+
+#: src/string/strsignal.c:75
+msgid "Alarm clock"
+msgstr "Аларм"
+
+#: src/string/strsignal.c:76
+msgid "Terminated"
+msgstr "Завршен"
+
+#: src/string/strsignal.c:78
+msgid "Stack fault"
+msgstr "Грешка стека"
+
+#: src/string/strsignal.c:84
+msgid "Child process status"
+msgstr "Статус подређеног процеса"
+
+#: src/string/strsignal.c:85
+msgid "Continued"
+msgstr "Настављен"
+
+#: src/string/strsignal.c:86
+msgid "Stopped (signal)"
+msgstr "Заустављен (сигнал)"
+
+#: src/string/strsignal.c:87
+msgid "Stopped"
+msgstr "Заустављен"
+
+#: src/string/strsignal.c:88
+msgid "Stopped (tty input)"
+msgstr "Заустављен (улаз са tty-ја)"
+
+#: src/string/strsignal.c:89
+msgid "Stopped (tty output)"
+msgstr "Заустављен (излаз на tty)"
+
+#: src/string/strsignal.c:90
+msgid "Urgent I/O condition"
+msgstr "Хитно У/И стање"
+
+#: src/string/strsignal.c:91
+msgid "CPU time limit exceeded"
+msgstr "Временско ограничење ЦПЈ је премашено"
+
+#: src/string/strsignal.c:92
+msgid "File size limit exceeded"
+msgstr "Ограничење величине датотеке је премашено"
+
+#: src/string/strsignal.c:93
+msgid "Virtual timer expired"
+msgstr "Виртуелни тајмер је истекао"
+
+#: src/string/strsignal.c:94
+msgid "Profiling timer expired"
+msgstr "Тајмер профилисања је истекао"
+
+#: src/string/strsignal.c:95
+msgid "Window changed"
+msgstr "Прозор је промењен"
+
+#: src/string/strsignal.c:96
+msgid "I/O possible"
+msgstr "У/И је могућ"
+
+#: src/string/strsignal.c:97
+msgid "Power failure"
+msgstr "Грешка напона"
+
+#: src/string/strsignal.c:98
+msgid "Bad system call"
+msgstr "Лош системски позив"
+
+#: src/string/strsignal.c:99
+msgid "RT32"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT33"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT34"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT35"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT36"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT37"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT38"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT39"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT40"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT41"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT42"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT43"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT44"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT45"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT46"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT47"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT48"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT49"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT50"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT51"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT52"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT53"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT54"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT55"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT56"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT57"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT58"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT59"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT60"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT61"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT62"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT63"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT64"
+msgstr ""

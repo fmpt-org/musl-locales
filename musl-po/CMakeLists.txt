@@ -1,0 +1,3 @@
+compile_translations(musl-i18n .UTF-8)
+install(FILES ${CATALOG_OUTPUTS}
+  DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/${MUSL_LOCPATH}")

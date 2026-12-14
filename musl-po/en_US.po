@@ -1,0 +1,939 @@
+msgid ""
+msgstr ""
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Language: en_US\n"
+"X-Source-Language: C\n"
+
+#: src/errno/__strerror.h:6
+msgid "No error information"
+msgstr "No error information"
+
+#: src/errno/__strerror.h:8
+msgid "Illegal byte sequence"
+msgstr "Illegal byte sequence"
+
+#: src/errno/__strerror.h:9
+msgid "Domain error"
+msgstr "Domain error"
+
+#: src/errno/__strerror.h:10
+msgid "Result not representable"
+msgstr "Result not representable"
+
+#: src/errno/__strerror.h:12
+msgid "Not a tty"
+msgstr "Not a tty"
+
+#: src/errno/__strerror.h:13
+msgid "Permission denied"
+msgstr "Permission denied"
+
+#: src/errno/__strerror.h:14
+msgid "Operation not permitted"
+msgstr "Operation not permitted"
+
+#: src/errno/__strerror.h:15
+msgid "No such file or directory"
+msgstr "No such file or directory"
+
+#: src/errno/__strerror.h:16
+msgid "No such process"
+msgstr "No such process"
+
+#: src/errno/__strerror.h:17
+msgid "File exists"
+msgstr "File exists"
+
+#: src/errno/__strerror.h:19
+msgid "Value too large for data type"
+msgstr "Value too large for data type"
+
+#: src/errno/__strerror.h:20
+msgid "No space left on device"
+msgstr "No space left on device"
+
+#: src/errno/__strerror.h:21 src/network/gai_strerror.c:14
+#: src/regex/regerror.c:25
+msgid "Out of memory"
+msgstr ""
+
+#: src/errno/__strerror.h:23
+msgid "Resource busy"
+msgstr "Resource busy"
+
+#: src/errno/__strerror.h:24
+msgid "Interrupted system call"
+msgstr "Interrupted system call"
+
+#: src/errno/__strerror.h:25
+msgid "Resource temporarily unavailable"
+msgstr "Resource temporarily unavailable"
+
+#: src/errno/__strerror.h:26
+msgid "Invalid seek"
+msgstr "Invalid seek"
+
+#: src/errno/__strerror.h:28
+msgid "Cross-device link"
+msgstr "Cross-device link"
+
+#: src/errno/__strerror.h:29
+msgid "Read-only file system"
+msgstr "Read-only file system"
+
+#: src/errno/__strerror.h:30
+msgid "Directory not empty"
+msgstr "Directory not empty"
+
+#: src/errno/__strerror.h:32
+msgid "Connection reset by peer"
+msgstr "Connection reset by peer"
+
+#: src/errno/__strerror.h:33
+msgid "Operation timed out"
+msgstr "Operation timed out"
+
+#: src/errno/__strerror.h:34
+msgid "Connection refused"
+msgstr "Connection refused"
+
+#: src/errno/__strerror.h:35
+msgid "Host is down"
+msgstr "Host is down"
+
+#: src/errno/__strerror.h:36
+msgid "Host is unreachable"
+msgstr "Host is unreachable"
+
+#: src/errno/__strerror.h:37
+msgid "Address in use"
+msgstr "Address in use"
+
+#: src/errno/__strerror.h:39 src/string/strsignal.c:74
+msgid "Broken pipe"
+msgstr "Broken pipe"
+
+#: src/errno/__strerror.h:40
+msgid "I/O error"
+msgstr "I/O error"
+
+#: src/errno/__strerror.h:41
+msgid "No such device or address"
+msgstr "No such device or address"
+
+#: src/errno/__strerror.h:42
+msgid "Block device required"
+msgstr "Block device required"
+
+#: src/errno/__strerror.h:43
+msgid "No such device"
+msgstr "No such device"
+
+#: src/errno/__strerror.h:44
+msgid "Not a directory"
+msgstr "Not a directory"
+
+#: src/errno/__strerror.h:45
+msgid "Is a directory"
+msgstr "Is a directory"
+
+#: src/errno/__strerror.h:46
+msgid "Text file busy"
+msgstr "Text file busy"
+
+#: src/errno/__strerror.h:47
+msgid "Exec format error"
+msgstr "Exec format error"
+
+#: src/errno/__strerror.h:49
+msgid "Invalid argument"
+msgstr "Invalid argument"
+
+#: src/errno/__strerror.h:51
+msgid "Argument list too long"
+msgstr "Argument list too long"
+
+#: src/errno/__strerror.h:52
+msgid "Symbolic link loop"
+msgstr "Symbolic link loop"
+
+#: src/errno/__strerror.h:53
+msgid "Filename too long"
+msgstr "Filename too long"
+
+#: src/errno/__strerror.h:54
+msgid "Too many open files in system"
+msgstr "Too many open files in system"
+
+#: src/errno/__strerror.h:55
+msgid "No file descriptors available"
+msgstr "No file descriptors available"
+
+#: src/errno/__strerror.h:56
+msgid "Bad file descriptor"
+msgstr "Bad file descriptor"
+
+#: src/errno/__strerror.h:57
+msgid "No child process"
+msgstr "No child process"
+
+#: src/errno/__strerror.h:58
+msgid "Bad address"
+msgstr "Bad address"
+
+#: src/errno/__strerror.h:59
+msgid "File too large"
+msgstr "File too large"
+
+#: src/errno/__strerror.h:60
+msgid "Too many links"
+msgstr "Too many links"
+
+#: src/errno/__strerror.h:61
+msgid "No locks available"
+msgstr "No locks available"
+
+#: src/errno/__strerror.h:63
+msgid "Resource deadlock would occur"
+msgstr "Resource deadlock would occur"
+
+#: src/errno/__strerror.h:64
+msgid "State not recoverable"
+msgstr "State not recoverable"
+
+#: src/errno/__strerror.h:65
+msgid "Previous owner died"
+msgstr "Previous owner died"
+
+#: src/errno/__strerror.h:66
+msgid "Operation canceled"
+msgstr "Operation canceled"
+
+#: src/errno/__strerror.h:67
+msgid "Function not implemented"
+msgstr "Function not implemented"
+
+#: src/errno/__strerror.h:68
+msgid "No message of desired type"
+msgstr "No message of desired type"
+
+#: src/errno/__strerror.h:69
+msgid "Identifier removed"
+msgstr "Identifier removed"
+
+#: src/errno/__strerror.h:70
+msgid "Device not a stream"
+msgstr "Device not a stream"
+
+#: src/errno/__strerror.h:71
+msgid "No data available"
+msgstr "No data available"
+
+#: src/errno/__strerror.h:72
+msgid "Device timeout"
+msgstr "Device timeout"
+
+#: src/errno/__strerror.h:73
+msgid "Out of streams resources"
+msgstr "Out of streams resources"
+
+#: src/errno/__strerror.h:74
+msgid "Link has been severed"
+msgstr "Link has been severed"
+
+#: src/errno/__strerror.h:75
+msgid "Protocol error"
+msgstr "Protocol error"
+
+#: src/errno/__strerror.h:76
+msgid "Bad message"
+msgstr "Bad message"
+
+#: src/errno/__strerror.h:77
+msgid "File descriptor in bad state"
+msgstr "File descriptor in bad state"
+
+#: src/errno/__strerror.h:78
+msgid "Not a socket"
+msgstr "Not a socket"
+
+#: src/errno/__strerror.h:79
+msgid "Destination address required"
+msgstr "Destination address required"
+
+#: src/errno/__strerror.h:80
+msgid "Message too large"
+msgstr "Message too large"
+
+#: src/errno/__strerror.h:81
+msgid "Protocol wrong type for socket"
+msgstr "Protocol wrong type for socket"
+
+#: src/errno/__strerror.h:82
+msgid "Protocol not available"
+msgstr "Protocol not available"
+
+#: src/errno/__strerror.h:83
+msgid "Protocol not supported"
+msgstr "Protocol not supported"
+
+#: src/errno/__strerror.h:84
+msgid "Socket type not supported"
+msgstr "Socket type not supported"
+
+#: src/errno/__strerror.h:85
+msgid "Not supported"
+msgstr "Not supported"
+
+#: src/errno/__strerror.h:86
+msgid "Protocol family not supported"
+msgstr "Protocol family not supported"
+
+#: src/errno/__strerror.h:87
+msgid "Address family not supported by protocol"
+msgstr "Address family not supported by protocol"
+
+#: src/errno/__strerror.h:88 src/network/hstrerror.c:9
+msgid "Address not available"
+msgstr "Address not available"
+
+#: src/errno/__strerror.h:89
+msgid "Network is down"
+msgstr "Network is down"
+
+#: src/errno/__strerror.h:90
+msgid "Network unreachable"
+msgstr "Network unreachable"
+
+#: src/errno/__strerror.h:91
+msgid "Connection reset by network"
+msgstr "Connection reset by network"
+
+#: src/errno/__strerror.h:92
+msgid "Connection aborted"
+msgstr "Connection aborted"
+
+#: src/errno/__strerror.h:93
+msgid "No buffer space available"
+msgstr "No buffer space available"
+
+#: src/errno/__strerror.h:94
+msgid "Socket is connected"
+msgstr "Socket is connected"
+
+#: src/errno/__strerror.h:95
+msgid "Socket not connected"
+msgstr "Socket not connected"
+
+#: src/errno/__strerror.h:96
+msgid "Cannot send after socket shutdown"
+msgstr "Cannot send after socket shutdown"
+
+#: src/errno/__strerror.h:97
+msgid "Operation already in progress"
+msgstr "Operation already in progress"
+
+#: src/errno/__strerror.h:98
+msgid "Operation in progress"
+msgstr "Operation in progress"
+
+#: src/errno/__strerror.h:99
+msgid "Stale file handle"
+msgstr "Stale file handle"
+
+#: src/errno/__strerror.h:100
+msgid "Data consistency error"
+msgstr ""
+
+#: src/errno/__strerror.h:101
+msgid "Resource not available"
+msgstr ""
+
+#: src/errno/__strerror.h:102
+msgid "Remote I/O error"
+msgstr "Remote I/O error"
+
+#: src/errno/__strerror.h:103
+msgid "Quota exceeded"
+msgstr "Quota exceeded"
+
+#: src/errno/__strerror.h:104
+msgid "No medium found"
+msgstr "No medium found"
+
+#: src/errno/__strerror.h:105
+msgid "Wrong medium type"
+msgstr "Wrong medium type"
+
+#: src/errno/__strerror.h:106
+msgid "Multihop attempted"
+msgstr ""
+
+#: src/errno/__strerror.h:107
+msgid "Required key not available"
+msgstr ""
+
+#: src/errno/__strerror.h:108
+msgid "Key has expired"
+msgstr ""
+
+#: src/errno/__strerror.h:109
+msgid "Key has been revoked"
+msgstr ""
+
+#: src/errno/__strerror.h:110
+msgid "Key was rejected by service"
+msgstr ""
+
+#: src/locale/langinfo.c:6
+msgid "Sun"
+msgstr "Sun"
+
+#: src/locale/langinfo.c:6
+msgid "Mon"
+msgstr "Mon"
+
+#: src/locale/langinfo.c:6
+msgid "Tue"
+msgstr "Tue"
+
+#: src/locale/langinfo.c:6
+msgid "Wed"
+msgstr "Wed"
+
+#: src/locale/langinfo.c:6
+msgid "Thu"
+msgstr "Thu"
+
+#: src/locale/langinfo.c:6
+msgid "Fri"
+msgstr "Fri"
+
+#: src/locale/langinfo.c:6
+msgid "Sat"
+msgstr "Sat"
+
+#: src/locale/langinfo.c:7
+msgid "Sunday"
+msgstr "Sunday"
+
+#: src/locale/langinfo.c:7
+msgid "Monday"
+msgstr "Monday"
+
+#: src/locale/langinfo.c:7
+msgid "Tuesday"
+msgstr "Tuesday"
+
+#: src/locale/langinfo.c:7
+msgid "Wednesday"
+msgstr "Wednesday"
+
+#: src/locale/langinfo.c:8
+msgid "Thursday"
+msgstr "Thursday"
+
+#: src/locale/langinfo.c:8
+msgid "Friday"
+msgstr "Friday"
+
+#: src/locale/langinfo.c:8
+msgid "Saturday"
+msgstr "Saturday"
+
+#: src/locale/langinfo.c:9
+msgid "Jan"
+msgstr "Jan"
+
+#: src/locale/langinfo.c:9
+msgid "Feb"
+msgstr "Feb"
+
+#: src/locale/langinfo.c:9
+msgid "Mar"
+msgstr "Mar"
+
+#: src/locale/langinfo.c:9
+msgid "Apr"
+msgstr "Apr"
+
+#: src/locale/langinfo.c:9 src/locale/langinfo.c:12
+msgid "May"
+msgstr "May"
+
+#: src/locale/langinfo.c:9
+msgid "Jun"
+msgstr "Jun"
+
+#: src/locale/langinfo.c:10
+msgid "Jul"
+msgstr "Jul"
+
+#: src/locale/langinfo.c:10
+msgid "Aug"
+msgstr "Aug"
+
+#: src/locale/langinfo.c:10
+msgid "Sep"
+msgstr "Sep"
+
+#: src/locale/langinfo.c:10
+msgid "Oct"
+msgstr "Oct"
+
+#: src/locale/langinfo.c:10
+msgid "Nov"
+msgstr "Nov"
+
+#: src/locale/langinfo.c:10
+msgid "Dec"
+msgstr "Dec"
+
+#: src/locale/langinfo.c:11
+msgid "January"
+msgstr "January"
+
+#: src/locale/langinfo.c:11
+msgid "February"
+msgstr "February"
+
+#: src/locale/langinfo.c:11
+msgid "March"
+msgstr "March"
+
+#: src/locale/langinfo.c:11
+msgid "April"
+msgstr "April"
+
+#: src/locale/langinfo.c:12
+msgid "June"
+msgstr "June"
+
+#: src/locale/langinfo.c:12
+msgid "July"
+msgstr "July"
+
+#: src/locale/langinfo.c:12
+msgid "August"
+msgstr "August"
+
+#: src/locale/langinfo.c:13
+msgid "September"
+msgstr "September"
+
+#: src/locale/langinfo.c:13
+msgid "October"
+msgstr "October"
+
+#: src/locale/langinfo.c:13
+msgid "November"
+msgstr "November"
+
+#: src/locale/langinfo.c:13
+msgid "December"
+msgstr "December"
+
+#: src/locale/langinfo.c:14
+msgid "AM"
+msgstr "AM"
+
+#: src/locale/langinfo.c:14
+msgid "PM"
+msgstr "PM"
+
+#: src/locale/langinfo.c:15 src/locale/langinfo.c:23
+msgid "%a %b %e %T %Y"
+msgstr "%a %b %e %T %Y"
+
+#: src/locale/langinfo.c:16 src/locale/langinfo.c:21
+msgid "%m/%d/%y"
+msgstr "%m/%d/%y"
+
+#: src/locale/langinfo.c:17 src/locale/langinfo.c:24
+msgid "%H:%M:%S"
+msgstr "%H:%M:%S"
+
+#: src/locale/langinfo.c:18
+msgid "%I:%M:%S %p"
+msgstr "%I:%M:%S %p"
+
+#: src/locale/langinfo.c:22
+msgid "0123456789"
+msgstr "0123456789"
+
+#: src/locale/langinfo.c:26
+msgid "^[yY]"
+msgstr "^[yY]"
+
+#: src/locale/langinfo.c:26
+msgid "^[nN]"
+msgstr "^[nN]"
+
+#: src/locale/langinfo.c:26
+msgid "yes"
+msgstr "yes"
+
+#: src/locale/langinfo.c:26
+msgid "no"
+msgstr "no"
+
+#: src/network/gai_strerror.c:5
+msgid "Invalid flags"
+msgstr "Invalid flags"
+
+#: src/network/gai_strerror.c:6
+msgid "Name does not resolve"
+msgstr "Name does not resolve"
+
+#: src/network/gai_strerror.c:7 src/network/hstrerror.c:7
+msgid "Try again"
+msgstr "Try again"
+
+#: src/network/gai_strerror.c:8 src/network/hstrerror.c:8
+msgid "Non-recoverable error"
+msgstr "Non-recoverable error"
+
+#: src/network/gai_strerror.c:9
+msgid "Name has no usable address"
+msgstr ""
+
+#: src/network/gai_strerror.c:10
+msgid "Unrecognized address family or invalid length"
+msgstr "Unrecognized address family or invalid length"
+
+#: src/network/gai_strerror.c:11
+msgid "Unrecognized socket type"
+msgstr "Unrecognized socket type"
+
+#: src/network/gai_strerror.c:12
+msgid "Unrecognized service"
+msgstr "Unrecognized service"
+
+#: src/network/gai_strerror.c:13 src/network/gai_strerror.c:17
+#: src/network/hstrerror.c:10 src/regex/regerror.c:27
+msgid "Unknown error"
+msgstr "Unknown error"
+
+#: src/network/gai_strerror.c:15
+msgid "System error"
+msgstr "System error"
+
+#: src/network/gai_strerror.c:16
+msgid "Overflow"
+msgstr "Overflow"
+
+#: src/network/hstrerror.c:6
+msgid "Host not found"
+msgstr "Host not found"
+
+#: src/regex/regerror.c:13
+msgid "No error"
+msgstr "No error"
+
+#: src/regex/regerror.c:14
+msgid "No match"
+msgstr "No match"
+
+#: src/regex/regerror.c:15
+msgid "Invalid regexp"
+msgstr "Invalid regexp"
+
+#: src/regex/regerror.c:16
+msgid "Unknown collating element"
+msgstr "Unknown collating element"
+
+#: src/regex/regerror.c:17
+msgid "Unknown character class name"
+msgstr "Unknown character class name"
+
+#: src/regex/regerror.c:18
+msgid "Trailing backslash"
+msgstr "Trailing backslash"
+
+#: src/regex/regerror.c:19
+msgid "Invalid back reference"
+msgstr "Invalid back reference"
+
+#: src/regex/regerror.c:20
+msgid "Missing ']'"
+msgstr "Missing ']'"
+
+#: src/regex/regerror.c:21
+msgid "Missing ')'"
+msgstr "Missing ')'"
+
+#: src/regex/regerror.c:22
+msgid "Missing '}'"
+msgstr "Missing '}'"
+
+#: src/regex/regerror.c:23
+msgid "Invalid contents of {}"
+msgstr "Invalid contents of {}"
+
+#: src/regex/regerror.c:24
+msgid "Invalid character range"
+msgstr "Invalid character range"
+
+#: src/regex/regerror.c:26
+msgid "Repetition not preceded by valid expression"
+msgstr "Repetition not preceded by valid expression"
+
+#: src/string/strsignal.c:61 src/string/strsignal.c:82
+msgid "Unknown signal"
+msgstr "Unknown signal"
+
+#: src/string/strsignal.c:62
+msgid "Hangup"
+msgstr "Hangup"
+
+#: src/string/strsignal.c:63
+msgid "Interrupt"
+msgstr "Interrupt"
+
+#: src/string/strsignal.c:64
+msgid "Quit"
+msgstr "Quit"
+
+#: src/string/strsignal.c:65
+msgid "Illegal instruction"
+msgstr "Illegal instruction"
+
+#: src/string/strsignal.c:66
+msgid "Trace/breakpoint trap"
+msgstr "Trace/breakpoint trap"
+
+#: src/string/strsignal.c:67
+msgid "Aborted"
+msgstr "Aborted"
+
+#: src/string/strsignal.c:68
+msgid "Bus error"
+msgstr "Bus error"
+
+#: src/string/strsignal.c:69
+msgid "Arithmetic exception"
+msgstr "Arithmetic exception"
+
+#: src/string/strsignal.c:70
+msgid "Killed"
+msgstr "Killed"
+
+#: src/string/strsignal.c:71
+msgid "User defined signal 1"
+msgstr "User defined signal 1"
+
+#: src/string/strsignal.c:72
+msgid "Segmentation fault"
+msgstr "Segmentation fault"
+
+#: src/string/strsignal.c:73
+msgid "User defined signal 2"
+msgstr "User defined signal 2"
+
+#: src/string/strsignal.c:75
+msgid "Alarm clock"
+msgstr "Alarm clock"
+
+#: src/string/strsignal.c:76
+msgid "Terminated"
+msgstr "Terminated"
+
+#: src/string/strsignal.c:78
+msgid "Stack fault"
+msgstr "Stack fault"
+
+#: src/string/strsignal.c:84
+msgid "Child process status"
+msgstr "Child process status"
+
+#: src/string/strsignal.c:85
+msgid "Continued"
+msgstr "Continued"
+
+#: src/string/strsignal.c:86
+msgid "Stopped (signal)"
+msgstr "Stopped (signal)"
+
+#: src/string/strsignal.c:87
+msgid "Stopped"
+msgstr "Stopped"
+
+#: src/string/strsignal.c:88
+msgid "Stopped (tty input)"
+msgstr "Stopped (tty input)"
+
+#: src/string/strsignal.c:89
+msgid "Stopped (tty output)"
+msgstr "Stopped (tty output)"
+
+#: src/string/strsignal.c:90
+msgid "Urgent I/O condition"
+msgstr "Urgent I/O condition"
+
+#: src/string/strsignal.c:91
+msgid "CPU time limit exceeded"
+msgstr "CPU time limit exceeded"
+
+#: src/string/strsignal.c:92
+msgid "File size limit exceeded"
+msgstr "File size limit exceeded"
+
+#: src/string/strsignal.c:93
+msgid "Virtual timer expired"
+msgstr "Virtual timer expired"
+
+#: src/string/strsignal.c:94
+msgid "Profiling timer expired"
+msgstr "Profiling timer expired"
+
+#: src/string/strsignal.c:95
+msgid "Window changed"
+msgstr "Window changed"
+
+#: src/string/strsignal.c:96
+msgid "I/O possible"
+msgstr "I/O possible"
+
+#: src/string/strsignal.c:97
+msgid "Power failure"
+msgstr "Power failure"
+
+#: src/string/strsignal.c:98
+msgid "Bad system call"
+msgstr "Bad system call"
+
+#: src/string/strsignal.c:99
+msgid "RT32"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT33"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT34"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT35"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT36"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT37"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT38"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT39"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT40"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT41"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT42"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT43"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT44"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT45"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT46"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT47"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT48"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT49"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT50"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT51"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT52"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT53"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT54"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT55"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT56"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT57"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT58"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT59"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT60"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT61"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT62"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT63"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT64"
+msgstr ""

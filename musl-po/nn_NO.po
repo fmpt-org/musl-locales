@@ -1,0 +1,939 @@
+msgid ""
+msgstr ""
+"Language: nn_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Language: nn_NO\n"
+"X-Source-Language: C\n"
+
+#: src/errno/__strerror.h:6
+msgid "No error information"
+msgstr "Inga feilinformasjon"
+
+#: src/errno/__strerror.h:8
+msgid "Illegal byte sequence"
+msgstr "Ugyldig bytesekvens"
+
+#: src/errno/__strerror.h:9
+msgid "Domain error"
+msgstr "Domenefeil"
+
+#: src/errno/__strerror.h:10
+msgid "Result not representable"
+msgstr "Resultatet kan ikkje representerast"
+
+#: src/errno/__strerror.h:12
+msgid "Not a tty"
+msgstr "Ikkje ein tty"
+
+#: src/errno/__strerror.h:13
+msgid "Permission denied"
+msgstr "Tilgang nekta"
+
+#: src/errno/__strerror.h:14
+msgid "Operation not permitted"
+msgstr "Operasjon ikkje tillatt"
+
+#: src/errno/__strerror.h:15
+msgid "No such file or directory"
+msgstr "Fila eller mappa finst ikkje"
+
+#: src/errno/__strerror.h:16
+msgid "No such process"
+msgstr "Prosessen finst ikkje"
+
+#: src/errno/__strerror.h:17
+msgid "File exists"
+msgstr "Fila finst"
+
+#: src/errno/__strerror.h:19
+msgid "Value too large for data type"
+msgstr "Verdien er for stor for datatypen"
+
+#: src/errno/__strerror.h:20
+msgid "No space left on device"
+msgstr "Inga plass igjen på eininga"
+
+#: src/errno/__strerror.h:21 src/network/gai_strerror.c:14
+#: src/regex/regerror.c:25
+msgid "Out of memory"
+msgstr ""
+
+#: src/errno/__strerror.h:23
+msgid "Resource busy"
+msgstr "Ressursen er oppteken"
+
+#: src/errno/__strerror.h:24
+msgid "Interrupted system call"
+msgstr "Systemkallet vart avbrote"
+
+#: src/errno/__strerror.h:25
+msgid "Resource temporarily unavailable"
+msgstr "Ressursen er midlertidig utilgjengeleg"
+
+#: src/errno/__strerror.h:26
+msgid "Invalid seek"
+msgstr "Ugyldig søk"
+
+#: src/errno/__strerror.h:28
+msgid "Cross-device link"
+msgstr "Lenkja kryssar einingar"
+
+#: src/errno/__strerror.h:29
+msgid "Read-only file system"
+msgstr "Skrivebeskytta filsystem"
+
+#: src/errno/__strerror.h:30
+msgid "Directory not empty"
+msgstr "Mappa er ikkje tom"
+
+#: src/errno/__strerror.h:32
+msgid "Connection reset by peer"
+msgstr "Tilkopling avbrote av motparten"
+
+#: src/errno/__strerror.h:33
+msgid "Operation timed out"
+msgstr "Operasjonen fekk eit tidsavbrot"
+
+#: src/errno/__strerror.h:34
+msgid "Connection refused"
+msgstr "Tilkopling nekta"
+
+#: src/errno/__strerror.h:35
+msgid "Host is down"
+msgstr "Tenaren er nede"
+
+#: src/errno/__strerror.h:36
+msgid "Host is unreachable"
+msgstr "Tenaren kan ikkje bli nådd"
+
+#: src/errno/__strerror.h:37
+msgid "Address in use"
+msgstr "Adressa er allereie i bruk"
+
+#: src/errno/__strerror.h:39 src/string/strsignal.c:74
+msgid "Broken pipe"
+msgstr "Datalinja (pipe) vart avbrutt"
+
+#: src/errno/__strerror.h:40
+msgid "I/O error"
+msgstr "I/O feil"
+
+#: src/errno/__strerror.h:41
+msgid "No such device or address"
+msgstr "Eininga eller adressa finst ikkje"
+
+#: src/errno/__strerror.h:42
+msgid "Block device required"
+msgstr "Treng ei blokkeining"
+
+#: src/errno/__strerror.h:43
+msgid "No such device"
+msgstr "Eininga finst ikkje"
+
+#: src/errno/__strerror.h:44
+msgid "Not a directory"
+msgstr "Er ikkje ei mappe"
+
+#: src/errno/__strerror.h:45
+msgid "Is a directory"
+msgstr "Er ei mappe"
+
+#: src/errno/__strerror.h:46
+msgid "Text file busy"
+msgstr "Tekstfila er oppteken"
+
+#: src/errno/__strerror.h:47
+msgid "Exec format error"
+msgstr "Feil med exec-format"
+
+#: src/errno/__strerror.h:49
+msgid "Invalid argument"
+msgstr "Ugyldig argument"
+
+#: src/errno/__strerror.h:51
+msgid "Argument list too long"
+msgstr "Argumentlista er for lang"
+
+#: src/errno/__strerror.h:52
+msgid "Symbolic link loop"
+msgstr "Symbolske lenkjer går i sirkel"
+
+#: src/errno/__strerror.h:53
+msgid "Filename too long"
+msgstr "Filnamnet er for langt"
+
+#: src/errno/__strerror.h:54
+msgid "Too many open files in system"
+msgstr "For mange opne filer på systemet"
+
+#: src/errno/__strerror.h:55
+msgid "No file descriptors available"
+msgstr "Ingen fildeskriptorar er tilgjengeleg"
+
+#: src/errno/__strerror.h:56
+msgid "Bad file descriptor"
+msgstr "Ugyldig fildeskriptor"
+
+#: src/errno/__strerror.h:57
+msgid "No child process"
+msgstr "Inga underprosess"
+
+#: src/errno/__strerror.h:58
+msgid "Bad address"
+msgstr "Ugyldig adresse"
+
+#: src/errno/__strerror.h:59
+msgid "File too large"
+msgstr "Fila er for stor"
+
+#: src/errno/__strerror.h:60
+msgid "Too many links"
+msgstr "For mange lenkjer"
+
+#: src/errno/__strerror.h:61
+msgid "No locks available"
+msgstr "Ingen låsar tilgjengeleg"
+
+#: src/errno/__strerror.h:63
+msgid "Resource deadlock would occur"
+msgstr "Ein vranglås ville oppstå for ressursen"
+
+#: src/errno/__strerror.h:64
+msgid "State not recoverable"
+msgstr "Tilstanden kan ikkje gjenopprettast"
+
+#: src/errno/__strerror.h:65
+msgid "Previous owner died"
+msgstr "Førre eigar daude"
+
+#: src/errno/__strerror.h:66
+msgid "Operation canceled"
+msgstr "Operasjonen vart avbrote"
+
+#: src/errno/__strerror.h:67
+msgid "Function not implemented"
+msgstr "Funksjonen er ikkje implementert"
+
+#: src/errno/__strerror.h:68
+msgid "No message of desired type"
+msgstr "Inga melding av den valde typen"
+
+#: src/errno/__strerror.h:69
+msgid "Identifier removed"
+msgstr "Identifikatoren er fjerna"
+
+#: src/errno/__strerror.h:70
+msgid "Device not a stream"
+msgstr "Eininga er ikkje ein straum"
+
+#: src/errno/__strerror.h:71
+msgid "No data available"
+msgstr "Inga data tilgjengeleg"
+
+#: src/errno/__strerror.h:72
+msgid "Device timeout"
+msgstr "Eininga fekk eit tidsavbrot"
+
+#: src/errno/__strerror.h:73
+msgid "Out of streams resources"
+msgstr "Tom for straumressursar"
+
+#: src/errno/__strerror.h:74
+msgid "Link has been severed"
+msgstr "Lenkja har blitt brutt"
+
+#: src/errno/__strerror.h:75
+msgid "Protocol error"
+msgstr "Protokollfeil"
+
+#: src/errno/__strerror.h:76
+msgid "Bad message"
+msgstr "Ugyldig melding"
+
+#: src/errno/__strerror.h:77
+msgid "File descriptor in bad state"
+msgstr "Fildeskriptoren er i ein ugyldig stand"
+
+#: src/errno/__strerror.h:78
+msgid "Not a socket"
+msgstr "Ikkje ein socket"
+
+#: src/errno/__strerror.h:79
+msgid "Destination address required"
+msgstr "Destinasjonadressa er obligatorisk"
+
+#: src/errno/__strerror.h:80
+msgid "Message too large"
+msgstr "Meldinga er for lang"
+
+#: src/errno/__strerror.h:81
+msgid "Protocol wrong type for socket"
+msgstr "Protokollen er ugyldig for denne typen socket"
+
+#: src/errno/__strerror.h:82
+msgid "Protocol not available"
+msgstr "Protokollen er ikkje tilgjengeleg"
+
+#: src/errno/__strerror.h:83
+msgid "Protocol not supported"
+msgstr "Protokollen er ikkje støtta"
+
+#: src/errno/__strerror.h:84
+msgid "Socket type not supported"
+msgstr "Sockettype er ikkje støtta"
+
+#: src/errno/__strerror.h:85
+msgid "Not supported"
+msgstr "Ikkje støtta"
+
+#: src/errno/__strerror.h:86
+msgid "Protocol family not supported"
+msgstr "Protokollfamilien er ikkje støtta"
+
+#: src/errno/__strerror.h:87
+msgid "Address family not supported by protocol"
+msgstr "Adressefamilien er ikkje støtta av protokollen"
+
+#: src/errno/__strerror.h:88 src/network/hstrerror.c:9
+msgid "Address not available"
+msgstr "Adressa er ikkje tilgjengeleg"
+
+#: src/errno/__strerror.h:89
+msgid "Network is down"
+msgstr "Nettverket er nede"
+
+#: src/errno/__strerror.h:90
+msgid "Network unreachable"
+msgstr "Kunne ikkje nå nettverket"
+
+#: src/errno/__strerror.h:91
+msgid "Connection reset by network"
+msgstr "Nettverket nullstilte tilkoplinga"
+
+#: src/errno/__strerror.h:92
+msgid "Connection aborted"
+msgstr "Tilkoplinga vart avbrote"
+
+#: src/errno/__strerror.h:93
+msgid "No buffer space available"
+msgstr "Inga tilgjengeleg plass til buffer"
+
+#: src/errno/__strerror.h:94
+msgid "Socket is connected"
+msgstr "Socket er tilkopla"
+
+#: src/errno/__strerror.h:95
+msgid "Socket not connected"
+msgstr "Socket er ikkje tilkopla"
+
+#: src/errno/__strerror.h:96
+msgid "Cannot send after socket shutdown"
+msgstr "Kan ikkje sende etter at socketen har avslutta"
+
+#: src/errno/__strerror.h:97
+msgid "Operation already in progress"
+msgstr "Operasjonen er allereie i gang"
+
+#: src/errno/__strerror.h:98
+msgid "Operation in progress"
+msgstr "Operasjonen er i gang"
+
+#: src/errno/__strerror.h:99
+msgid "Stale file handle"
+msgstr "Ugyldig filreferanse"
+
+#: src/errno/__strerror.h:100
+msgid "Data consistency error"
+msgstr ""
+
+#: src/errno/__strerror.h:101
+msgid "Resource not available"
+msgstr ""
+
+#: src/errno/__strerror.h:102
+msgid "Remote I/O error"
+msgstr "Ekstern I/O-feil"
+
+#: src/errno/__strerror.h:103
+msgid "Quota exceeded"
+msgstr "Kvoten er brukt opp"
+
+#: src/errno/__strerror.h:104
+msgid "No medium found"
+msgstr "Inga medie funnet"
+
+#: src/errno/__strerror.h:105
+msgid "Wrong medium type"
+msgstr "Feil medietype"
+
+#: src/errno/__strerror.h:106
+msgid "Multihop attempted"
+msgstr ""
+
+#: src/errno/__strerror.h:107
+msgid "Required key not available"
+msgstr ""
+
+#: src/errno/__strerror.h:108
+msgid "Key has expired"
+msgstr ""
+
+#: src/errno/__strerror.h:109
+msgid "Key has been revoked"
+msgstr ""
+
+#: src/errno/__strerror.h:110
+msgid "Key was rejected by service"
+msgstr ""
+
+#: src/locale/langinfo.c:6
+msgid "Sun"
+msgstr "sun"
+
+#: src/locale/langinfo.c:6
+msgid "Mon"
+msgstr "mån"
+
+#: src/locale/langinfo.c:6
+msgid "Tue"
+msgstr "tys"
+
+#: src/locale/langinfo.c:6
+msgid "Wed"
+msgstr "ons"
+
+#: src/locale/langinfo.c:6
+msgid "Thu"
+msgstr "tor"
+
+#: src/locale/langinfo.c:6
+msgid "Fri"
+msgstr "fre"
+
+#: src/locale/langinfo.c:6
+msgid "Sat"
+msgstr "lau"
+
+#: src/locale/langinfo.c:7
+msgid "Sunday"
+msgstr "sun"
+
+#: src/locale/langinfo.c:7
+msgid "Monday"
+msgstr "måndag"
+
+#: src/locale/langinfo.c:7
+msgid "Tuesday"
+msgstr "tysdag"
+
+#: src/locale/langinfo.c:7
+msgid "Wednesday"
+msgstr "onsdag"
+
+#: src/locale/langinfo.c:8
+msgid "Thursday"
+msgstr "torsdag"
+
+#: src/locale/langinfo.c:8
+msgid "Friday"
+msgstr "fredag"
+
+#: src/locale/langinfo.c:8
+msgid "Saturday"
+msgstr "laurdag"
+
+#: src/locale/langinfo.c:9
+msgid "Jan"
+msgstr "jan"
+
+#: src/locale/langinfo.c:9
+msgid "Feb"
+msgstr "feb"
+
+#: src/locale/langinfo.c:9
+msgid "Mar"
+msgstr "mar"
+
+#: src/locale/langinfo.c:9
+msgid "Apr"
+msgstr "apr"
+
+#: src/locale/langinfo.c:9 src/locale/langinfo.c:12
+msgid "May"
+msgstr "mai"
+
+#: src/locale/langinfo.c:9
+msgid "Jun"
+msgstr "jun"
+
+#: src/locale/langinfo.c:10
+msgid "Jul"
+msgstr "jul"
+
+#: src/locale/langinfo.c:10
+msgid "Aug"
+msgstr "aug"
+
+#: src/locale/langinfo.c:10
+msgid "Sep"
+msgstr "sep"
+
+#: src/locale/langinfo.c:10
+msgid "Oct"
+msgstr "okt"
+
+#: src/locale/langinfo.c:10
+msgid "Nov"
+msgstr "nov"
+
+#: src/locale/langinfo.c:10
+msgid "Dec"
+msgstr "des"
+
+#: src/locale/langinfo.c:11
+msgid "January"
+msgstr "januar"
+
+#: src/locale/langinfo.c:11
+msgid "February"
+msgstr "februar"
+
+#: src/locale/langinfo.c:11
+msgid "March"
+msgstr "mars"
+
+#: src/locale/langinfo.c:11
+msgid "April"
+msgstr "april"
+
+#: src/locale/langinfo.c:12
+msgid "June"
+msgstr "juni"
+
+#: src/locale/langinfo.c:12
+msgid "July"
+msgstr "juli"
+
+#: src/locale/langinfo.c:12
+msgid "August"
+msgstr "august"
+
+#: src/locale/langinfo.c:13
+msgid "September"
+msgstr "september"
+
+#: src/locale/langinfo.c:13
+msgid "October"
+msgstr "oktober"
+
+#: src/locale/langinfo.c:13
+msgid "November"
+msgstr "november"
+
+#: src/locale/langinfo.c:13
+msgid "December"
+msgstr "desember"
+
+#: src/locale/langinfo.c:14
+msgid "AM"
+msgstr ""
+
+#: src/locale/langinfo.c:14
+msgid "PM"
+msgstr ""
+
+#: src/locale/langinfo.c:15 src/locale/langinfo.c:23
+msgid "%a %b %e %T %Y"
+msgstr "%a %e %b %T %Y"
+
+#: src/locale/langinfo.c:16 src/locale/langinfo.c:21
+msgid "%m/%d/%y"
+msgstr "%d/%m/%y"
+
+#: src/locale/langinfo.c:17 src/locale/langinfo.c:24
+msgid "%H:%M:%S"
+msgstr "%H:%M:%S"
+
+#: src/locale/langinfo.c:18
+msgid "%I:%M:%S %p"
+msgstr "%H:%M:%S"
+
+#: src/locale/langinfo.c:22
+msgid "0123456789"
+msgstr "0123456789"
+
+#: src/locale/langinfo.c:26
+msgid "^[yY]"
+msgstr "^[jJ]"
+
+#: src/locale/langinfo.c:26
+msgid "^[nN]"
+msgstr "^[nN]"
+
+#: src/locale/langinfo.c:26
+msgid "yes"
+msgstr "ja"
+
+#: src/locale/langinfo.c:26
+msgid "no"
+msgstr "nei"
+
+#: src/network/gai_strerror.c:5
+msgid "Invalid flags"
+msgstr "Ugyldige flagg"
+
+#: src/network/gai_strerror.c:6
+msgid "Name does not resolve"
+msgstr "Namnet kan ikkje bli slått opp"
+
+#: src/network/gai_strerror.c:7 src/network/hstrerror.c:7
+msgid "Try again"
+msgstr "Prøv igjen"
+
+#: src/network/gai_strerror.c:8 src/network/hstrerror.c:8
+msgid "Non-recoverable error"
+msgstr "Feil som ikkje kan gjenopprettast"
+
+#: src/network/gai_strerror.c:9
+msgid "Name has no usable address"
+msgstr ""
+
+#: src/network/gai_strerror.c:10
+msgid "Unrecognized address family or invalid length"
+msgstr "Ukjent adressefamilie eller ugyldig lengde"
+
+#: src/network/gai_strerror.c:11
+msgid "Unrecognized socket type"
+msgstr "Ukjent sockettype"
+
+#: src/network/gai_strerror.c:12
+msgid "Unrecognized service"
+msgstr "Ukjent teneste"
+
+#: src/network/gai_strerror.c:13 src/network/gai_strerror.c:17
+#: src/network/hstrerror.c:10 src/regex/regerror.c:27
+msgid "Unknown error"
+msgstr "Ukjent feil"
+
+#: src/network/gai_strerror.c:15
+msgid "System error"
+msgstr "Systemfeil"
+
+#: src/network/gai_strerror.c:16
+msgid "Overflow"
+msgstr "Flyt over"
+
+#: src/network/hstrerror.c:6
+msgid "Host not found"
+msgstr "Vert ikkje funnet"
+
+#: src/regex/regerror.c:13
+msgid "No error"
+msgstr "Ingen feil"
+
+#: src/regex/regerror.c:14
+msgid "No match"
+msgstr "Inga treff"
+
+#: src/regex/regerror.c:15
+msgid "Invalid regexp"
+msgstr "Ugyldig regexp"
+
+#: src/regex/regerror.c:16
+msgid "Unknown collating element"
+msgstr "Ugyldig sorteringselement"
+
+#: src/regex/regerror.c:17
+msgid "Unknown character class name"
+msgstr "Ugyldig namn for teiknklasse"
+
+#: src/regex/regerror.c:18
+msgid "Trailing backslash"
+msgstr "Etterfølgjande omvendt skråstrek (\\)"
+
+#: src/regex/regerror.c:19
+msgid "Invalid back reference"
+msgstr "Uglydig bakoverreferanse"
+
+#: src/regex/regerror.c:20
+msgid "Missing ']'"
+msgstr "Manglande «]»"
+
+#: src/regex/regerror.c:21
+msgid "Missing ')'"
+msgstr "Manglande «)»"
+
+#: src/regex/regerror.c:22
+msgid "Missing '}'"
+msgstr "Manglande «}»"
+
+#: src/regex/regerror.c:23
+msgid "Invalid contents of {}"
+msgstr "Ugyldig innhald i {}"
+
+#: src/regex/regerror.c:24
+msgid "Invalid character range"
+msgstr "Ugyldig teiknintervall"
+
+#: src/regex/regerror.c:26
+msgid "Repetition not preceded by valid expression"
+msgstr "Det er ikkje eit gyldig uttrykk før repetisjonen"
+
+#: src/string/strsignal.c:61 src/string/strsignal.c:82
+msgid "Unknown signal"
+msgstr "Ukjent signal"
+
+#: src/string/strsignal.c:62
+msgid "Hangup"
+msgstr "Lagt på"
+
+#: src/string/strsignal.c:63
+msgid "Interrupt"
+msgstr "Avbrote"
+
+#: src/string/strsignal.c:64
+msgid "Quit"
+msgstr "Avslutt"
+
+#: src/string/strsignal.c:65
+msgid "Illegal instruction"
+msgstr "Ugyldig instruksjon"
+
+#: src/string/strsignal.c:66
+msgid "Trace/breakpoint trap"
+msgstr "Sporing/breakpoint vart fanget"
+
+#: src/string/strsignal.c:67
+msgid "Aborted"
+msgstr "Avbrote"
+
+#: src/string/strsignal.c:68
+msgid "Bus error"
+msgstr "Bussfeil"
+
+#: src/string/strsignal.c:69
+msgid "Arithmetic exception"
+msgstr "Aritmetisk unntak (exception)"
+
+#: src/string/strsignal.c:70
+msgid "Killed"
+msgstr "Drept"
+
+#: src/string/strsignal.c:71
+msgid "User defined signal 1"
+msgstr "Brukardefinert signal 1"
+
+#: src/string/strsignal.c:72
+msgid "Segmentation fault"
+msgstr "Minnepeikarfeil"
+
+#: src/string/strsignal.c:73
+msgid "User defined signal 2"
+msgstr "Brukardefinert signal 2"
+
+#: src/string/strsignal.c:75
+msgid "Alarm clock"
+msgstr "Alarmklokke"
+
+#: src/string/strsignal.c:76
+msgid "Terminated"
+msgstr "Avslutta"
+
+#: src/string/strsignal.c:78
+msgid "Stack fault"
+msgstr "Stabelfeil"
+
+#: src/string/strsignal.c:84
+msgid "Child process status"
+msgstr "Status for underprosess"
+
+#: src/string/strsignal.c:85
+msgid "Continued"
+msgstr "Fortsatt"
+
+#: src/string/strsignal.c:86
+msgid "Stopped (signal)"
+msgstr "Stoppa (signal)"
+
+#: src/string/strsignal.c:87
+msgid "Stopped"
+msgstr "Stoppa"
+
+#: src/string/strsignal.c:88
+msgid "Stopped (tty input)"
+msgstr "Stoppa (tty inndata)"
+
+#: src/string/strsignal.c:89
+msgid "Stopped (tty output)"
+msgstr "Stoppa (tty utdata)"
+
+#: src/string/strsignal.c:90
+msgid "Urgent I/O condition"
+msgstr "I/O-betingelse som hastar"
+
+#: src/string/strsignal.c:91
+msgid "CPU time limit exceeded"
+msgstr "CPU tidsgrensa er oppnådd"
+
+#: src/string/strsignal.c:92
+msgid "File size limit exceeded"
+msgstr "Grense for filstorleik er oppnådd"
+
+#: src/string/strsignal.c:93
+msgid "Virtual timer expired"
+msgstr "Virtuell tidtakar er gått ut på dato"
+
+#: src/string/strsignal.c:94
+msgid "Profiling timer expired"
+msgstr "Profileringstidtakaren er gått ut på dato"
+
+#: src/string/strsignal.c:95
+msgid "Window changed"
+msgstr "Vindauge endra"
+
+#: src/string/strsignal.c:96
+msgid "I/O possible"
+msgstr "I/O er mogleg"
+
+#: src/string/strsignal.c:97
+msgid "Power failure"
+msgstr "Straumfeil"
+
+#: src/string/strsignal.c:98
+msgid "Bad system call"
+msgstr "Ugyldig systemkall"
+
+#: src/string/strsignal.c:99
+msgid "RT32"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT33"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT34"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT35"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT36"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT37"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT38"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT39"
+msgstr ""
+
+#: src/string/strsignal.c:100
+msgid "RT40"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT41"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT42"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT43"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT44"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT45"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT46"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT47"
+msgstr ""
+
+#: src/string/strsignal.c:101
+msgid "RT48"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT49"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT50"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT51"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT52"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT53"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT54"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT55"
+msgstr ""
+
+#: src/string/strsignal.c:102
+msgid "RT56"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT57"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT58"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT59"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT60"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT61"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT62"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT63"
+msgstr ""
+
+#: src/string/strsignal.c:103
+msgid "RT64"
+msgstr ""
